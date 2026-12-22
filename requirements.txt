@@ -1,7 +1,7 @@
 streamlit 
 pandas
-plotly.express 
+plotly
 json
 io
 pathlib
-Path
+
