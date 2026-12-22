@@ -1,6 +1,5 @@
 streamlit 
 pandas
 plotly.express
-io
 pathlib
 path
